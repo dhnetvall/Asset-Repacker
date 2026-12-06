@@ -1,2 +1,1 @@
-# Asset-Repacker
-Python GUI tool for inspecting and editing Unity .assets / .bundle files, built on UnityPy. Supports mesh (OBJ/DAE), texture (PNG/JPG), and raw asset import/export with a plugin system.
+A Unity asset bundle viewer and editor with an ABE-inspired interface. Features include multi-file tabs, asset list with type filtering, scene hierarchy, 3D mesh preview (GPU via ModernGL + software fallback), texture preview, field editor with PPtr navigation, drag & drop, and an extensible plugin system for custom import/export formats.
